@@ -54,7 +54,7 @@ Partnerships, client work, hiring or press: tell us what you have in mind throug
 
 <br>
 <p align="center">
-  <a href="https://metro-s.github.io"><img alt="Metro's" src="assets/logo.png" height="36"></a>
+  <a href="https://metro-s.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png"><img alt="Metro's" src="assets/logo-light.png" height="48"></picture></a>
   <br>
   <sub>© 2026 Metro's</sub>
 </p>

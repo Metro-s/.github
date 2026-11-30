@@ -20,9 +20,11 @@ Our second, **Estro**, an online vinyl record shop, is on the way.
 
 | App | Status | What it does |
 |---|---|---|
-| **[anana](https://anana.wedding-card-generator.workers.dev/)** | Live | Online wedding invitations in eight designs, in English, Malay and Indonesian. |
-| **Estro** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
+| **[anana](https://metro-s.github.io/anana)** | Live | Online wedding invitations in eight designs, in English, Malay and Indonesian. |
+| **[Estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
 | Metro's third app | Something new is brewing | A third idea is in the works. We will name it when there is something to show. |
+
+[See all our products](https://metro-s.github.io/products)
 
 ## What goes into an anana invitation
 
@@ -38,7 +40,19 @@ Our second, **Estro**, an online vinyl record shop, is on the way.
 - **Online for 1 to 90 days:** it opens at 00:00 on the date you pick and closes by itself. One day costs RM5 and 30 days cost RM15.
 - **Shared on WhatsApp or by QR code:** send the link in a message, or print the QR code on paper cards for older relatives.
 
-[Try anana](https://anana.wedding-card-generator.workers.dev/) · [See it on our website](https://metro-s.github.io/#latest)
+[Try anana](https://anana.wedding-card-generator.workers.dev/) · [Read more about anana](https://metro-s.github.io/anana)
+
+## Estro, coming soon
+
+Estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
+seven countries across Southeast Asia.
+
+- **Used records graded twice:** each used copy gets its own photos and two grades on the Goldmine scale, one for the record and one for the sleeve.
+- **Prices in your own currency:** each country gets prices set in its own currency.
+- **Pay the way your country pays:** cards, Apple Pay and Google Pay, plus local methods such as FPX, PayNow, PromptPay and GCash.
+- **Estro Points:** customers earn points on paid orders and take them off the price of the next one.
+
+[Read more about Estro](https://metro-s.github.io/estro)
 
 ## What Metro's does
 

@@ -2,14 +2,15 @@
   <a href="https://metro-s.github.io">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Metro's: we make apps, starting with weddings" src="assets/banner-light.png" width="100%">
+      <img alt="Metro's: we design, build and run our own apps. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
 
-Metro's is an ICT company founded in 2026. We design, build and run our own apps. Our first app,
-**anana**, makes online wedding invitations that open on the date you choose, from RM5 for one day.
-Our second, **Estro**, an online vinyl record shop, is on the way.
+Metro's is an ICT company founded in 2026. We design, build and run our own apps, and build web apps,
+mobile apps and digital tools for clients. Our first app, **anana**, makes online wedding invitations
+that open on the date you choose, from RM5 for one day. Our second, **Estro**, an online vinyl record
+shop, is on the way.
 
 ## Our apps
 

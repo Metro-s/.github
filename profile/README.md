@@ -8,20 +8,20 @@
 </p>
 
 Metro's is an ICT company founded in 2026. We design, build and run our own apps, and build web apps,
-mobile apps and digital tools for clients. Our first app, **anana**, makes online wedding invitations
-that open on the date you choose, from RM5 for one day. Our second, **estro**, an online vinyl record
+mobile apps and digital tools for clients. Our first app, **anana**, is a wedding card generator: it makes
+invitations that open on the date you choose, from RM5 for one day. Our second, **estro**, an online vinyl record
 shop, is on the way.
 
 ## Our apps
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Three Metro's apps: anana is live, estro is coming soon, a third idea is brewing" src="assets/products-light.png" width="100%">
+  <img alt="Metro's apps with their logos and sites: anana, the wedding card generator, is live; estro, the vinyl record shop, is coming soon; a third app is still locked" src="assets/products-light.png" width="100%">
 </picture>
 
 | App | Status | What it does |
 |---|---|---|
-| **[anana](https://metro-s.github.io/anana)** | Live | Online wedding invitations in eight designs, in English, Malay and Indonesian. |
+| **[anana](https://metro-s.github.io/anana)** | Live | A wedding card generator with eight designs, in English, Malay and Indonesian. |
 | **[estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
 | Metro's third app | Something new is brewing | A third idea is in the works. We will name it when there is something to show. |
 
@@ -31,7 +31,7 @@ shop, is on the way.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/anana-dark.png">
-  <img alt="anana's eight designs beside the invitation guests open, with directions and family contacts" src="assets/anana-light.png" width="100%">
+  <img alt="anana's real editor, with the eight designs and a live preview, beside a phone showing the opened card's date, time, venue and Get Directions button" src="assets/anana-light.png" width="100%">
 </picture>
 
 - **Eight designs:** Minimalist, Floral, Luxury, Traditional in three colours, Modern or Botanical, each carrying the names, date, venue and up to seven photos.

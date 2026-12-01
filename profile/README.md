@@ -9,20 +9,20 @@
 
 Metro's is an ICT company founded in 2026. We design, build and run our own apps, and build web apps,
 mobile apps and digital tools for clients. Our first app, **anana**, makes online wedding invitations
-that open on the date you choose, from RM5 for one day. Our second, **Estro**, an online vinyl record
+that open on the date you choose, from RM5 for one day. Our second, **estro**, an online vinyl record
 shop, is on the way.
 
 ## Our apps
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Three Metro's apps: anana is live, Estro is coming soon, a third idea is brewing" src="assets/products-light.png" width="100%">
+  <img alt="Three Metro's apps: anana is live, estro is coming soon, a third idea is brewing" src="assets/products-light.png" width="100%">
 </picture>
 
 | App | Status | What it does |
 |---|---|---|
 | **[anana](https://metro-s.github.io/anana)** | Live | Online wedding invitations in eight designs, in English, Malay and Indonesian. |
-| **[Estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
+| **[estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
 | Metro's third app | Something new is brewing | A third idea is in the works. We will name it when there is something to show. |
 
 [See all our products](https://metro-s.github.io/products)
@@ -43,23 +43,23 @@ shop, is on the way.
 
 [Try anana](https://anana.wedding-card-generator.workers.dev/) · [Read more about anana](https://metro-s.github.io/anana)
 
-## Estro, coming soon
+## estro, coming soon
 
-Estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
+estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
 seven countries across Southeast Asia.
 
 - **Used records graded twice:** each used copy gets its own photos and two grades on the Goldmine scale, one for the record and one for the sleeve.
 - **Prices in your own currency:** each country gets prices set in its own currency.
 - **Pay the way your country pays:** cards, Apple Pay and Google Pay, plus local methods such as FPX, PayNow, PromptPay and GCash.
-- **Estro Points:** customers earn points on paid orders and take them off the price of the next one.
+- **estro Points:** customers earn points on paid orders and take them off the price of the next one.
 
-[Read more about Estro](https://metro-s.github.io/estro)
+[Read more about estro](https://metro-s.github.io/estro)
 
 ## What Metro's does
 
 | Our own apps | Apps for clients | Running the apps we launch |
 |---|---|---|
-| We design and build apps of our own, one problem at a time. anana came first, and Estro is next. | We also build for clients: web apps, mobile apps and digital tools. | We run what we launch: hosting, fixes and updates. |
+| We design and build apps of our own, one problem at a time. anana came first, and estro is next. | We also build for clients: web apps, mobile apps and digital tools. | We run what we launch: hosting, fixes and updates. |
 
 ## Work with us
 

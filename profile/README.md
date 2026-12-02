@@ -50,13 +50,14 @@ design their own shirts, and a private ERP where the team runs everything behind
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heritage-dark.png">
-  <img alt="Heritage.Clo's ERP dashboard, with sales for the last 30 days and the orders, payments and stock that need attention, beside a phone showing the shop's home page: Shirts, and shirts made to your design" src="assets/heritage-light.png" width="100%">
+  <img alt="Heritage.Clo's ERP dashboard, with sales for the last 30 days and the orders, payments and stock that need attention, beside a phone showing the shop's home page: a full-screen photo behind the headline Shirts, and shirts made to your design" src="assets/heritage-light.png" width="100%">
 </picture>
 
+- **A home page that makes an entrance:** the logo draws itself, flies into the header and the screen lifts, then full-screen photos change behind the headline.
 - **A shop for phones and laptops:** search and filters, live stock for every size and colour, and checkout by bank transfer or cash on delivery.
 - **A custom shirt designer:** customers place their text and logo and choose sizes, and pay nothing until they approve the quotation.
 - **One ERP behind it all:** orders, stock, customers, promotions and reports, with spreadsheet downloads for month-end.
-- **Website editing with no code:** the team changes the home page, pages, news, logo and colours themselves.
+- **Website editing with no code:** the team changes the home page and its slideshow photos, pages, news, logo and colours themselves.
 - **Roles and an audit log:** Owner, Admin and Staff to start with, and a permanent record of who changed what, and when.
 
 [See what's inside Heritage.Clo](https://metro-s.github.io/heritage-clo)

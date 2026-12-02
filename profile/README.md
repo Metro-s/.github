@@ -10,20 +10,20 @@
 Metro's is an ICT company founded in 2026. We design, build and run apps, our own and our partners', and
 build web apps, mobile apps and digital tools for clients. Our first app, **anana**, is a wedding card generator: it makes
 invitations that open on the date you choose, from RM5 for one day. **Heritage.Clo**, a clothing shop with its own
-ERP, is our first partner project, built together with the brand. **estro**, an online vinyl record shop, is on the way.
+ERP, is our first partner project, built together with the brand. **Estro**, an online vinyl record shop, is on the way.
 
 ## Our products
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Metro's products with their logos and sites: anana, the wedding card generator, is live; Heritage.Clo, the clothing shop and ERP, is a partner project; estro, the vinyl record shop, is coming soon" src="assets/products-light.png" width="100%">
+  <img alt="Metro's products with their logos and sites: anana, the wedding card generator, is live; Heritage.Clo, the clothing shop and ERP, is a partner project; Estro, the vinyl record shop, is coming soon" src="assets/products-light.png" width="100%">
 </picture>
 
 | Product | Status | What it does |
 |---|---|---|
 | **[anana](https://metro-s.github.io/anana)** | Live | A wedding card generator with eight designs, in English, Malay and Indonesian. |
 | **[Heritage.Clo](https://metro-s.github.io/heritage-clo)** | Partner project | An online clothing shop with a custom shirt designer, and a private ERP where the team runs orders, stock and the website. |
-| **[estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
+| **[Estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
 
 [See all our products](https://metro-s.github.io/products)
 
@@ -61,23 +61,23 @@ design their own shirts, and a private ERP where the team runs everything behind
 
 [See what's inside Heritage.Clo](https://metro-s.github.io/heritage-clo)
 
-## estro, coming soon
+## Estro, coming soon
 
-estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
+Estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
 seven countries across Southeast Asia.
 
 - **Used records graded twice:** each used copy gets its own photos and two grades on the Goldmine scale, one for the record and one for the sleeve.
 - **Prices in your own currency:** each country gets prices set in its own currency.
 - **Pay the way your country pays:** cards, Apple Pay and Google Pay, plus local methods such as FPX, PayNow, PromptPay and GCash.
-- **estro Points:** customers earn points on paid orders and take them off the price of the next one.
+- **Estro Points:** customers earn points on paid orders and take them off the price of the next one.
 
-[Read more about estro](https://metro-s.github.io/estro)
+[Read more about Estro](https://metro-s.github.io/estro)
 
 ## What Metro's does
 
 | Our own apps | Apps for clients | Running the apps we launch |
 |---|---|---|
-| We design and build apps of our own, one problem at a time. anana came first, and estro is next. | We also build for clients and partners: web apps, mobile apps and digital tools. Heritage.Clo was our first. | We run what we launch: hosting, fixes and updates. |
+| We design and build apps of our own, one problem at a time. anana came first, and Estro is next. | We also build for clients and partners: web apps, mobile apps and digital tools. Heritage.Clo was our first. | We run what we launch: hosting, fixes and updates. |
 
 ## Work with us
 

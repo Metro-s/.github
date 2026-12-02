@@ -9,21 +9,21 @@
 
 Metro's is an ICT company founded in 2026. We design, build and run our own apps, and build web apps,
 mobile apps and digital tools for clients. Our first app, **anana**, is a wedding card generator: it makes
-invitations that open on the date you choose, from RM5 for one day. Our second, **estro**, an online vinyl record
-shop, is on the way.
+invitations that open on the date you choose, from RM5 for one day. **Heritage.Clo**, a clothing shop with its own
+ERP, is our first partner project, built together with the brand. **estro**, an online vinyl record shop, is on the way.
 
-## Our apps
+## Our products
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Metro's apps with their logos and sites: anana, the wedding card generator, is live; estro, the vinyl record shop, is coming soon; a third app is still locked" src="assets/products-light.png" width="100%">
+  <img alt="Metro's products with their logos and sites: anana, the wedding card generator, is live; Heritage.Clo, the clothing shop and ERP, is a partner project; estro, the vinyl record shop, is coming soon" src="assets/products-light.png" width="100%">
 </picture>
 
-| App | Status | What it does |
+| Product | Status | What it does |
 |---|---|---|
 | **[anana](https://metro-s.github.io/anana)** | Live | A wedding card generator with eight designs, in English, Malay and Indonesian. |
+| **[Heritage.Clo](https://metro-s.github.io/heritage-clo)** | Partner project | An online clothing shop with a custom shirt designer, and a private ERP where the team runs orders, stock and the website. |
 | **[estro](https://metro-s.github.io/estro)** | Coming soon | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
-| Metro's third app | Something new is brewing | A third idea is in the works. We will name it when there is something to show. |
 
 [See all our products](https://metro-s.github.io/products)
 
@@ -43,6 +43,19 @@ shop, is on the way.
 
 [Try anana](https://anana.wedding-card-generator.workers.dev/) · [Read more about anana](https://metro-s.github.io/anana)
 
+## Heritage.Clo, our first partner project
+
+We built Heritage.Clo together with the clothing brand of the same name: a website where customers shop and
+design their own shirts, and a private ERP where the team runs everything behind it.
+
+- **A shop for phones and laptops:** search and filters, live stock for every size and colour, and checkout by bank transfer or cash on delivery.
+- **A custom shirt designer:** customers place their text and logo and choose sizes, and pay nothing until they approve the quotation.
+- **One ERP behind it all:** orders, stock, customers, promotions and reports, with spreadsheet downloads for month-end.
+- **Website editing with no code:** the team changes the home page, pages, news, logo and colours themselves.
+- **Roles and an audit log:** Owner, Admin and Staff to start with, and a permanent record of who changed what, and when.
+
+[See what's inside Heritage.Clo](https://metro-s.github.io/heritage-clo)
+
 ## estro, coming soon
 
 estro will be an online shop for new and used vinyl records, based in Malaysia and selling to
@@ -59,7 +72,7 @@ seven countries across Southeast Asia.
 
 | Our own apps | Apps for clients | Running the apps we launch |
 |---|---|---|
-| We design and build apps of our own, one problem at a time. anana came first, and estro is next. | We also build for clients: web apps, mobile apps and digital tools. | We run what we launch: hosting, fixes and updates. |
+| We design and build apps of our own, one problem at a time. anana came first, and estro is next. | We also build for clients and partners: web apps, mobile apps and digital tools. Heritage.Clo was our first. | We run what we launch: hosting, fixes and updates. |
 
 ## Work with us
 

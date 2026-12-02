@@ -2,13 +2,13 @@
   <a href="https://metro-s.github.io">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Metro's: we design, build and run our own apps. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
+      <img alt="Metro's: we design, build and run apps. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
 
-Metro's is an ICT company founded in 2026. We design, build and run our own apps, and build web apps,
-mobile apps and digital tools for clients. Our first app, **anana**, is a wedding card generator: it makes
+Metro's is an ICT company founded in 2026. We design, build and run apps, our own and our partners', and
+build web apps, mobile apps and digital tools for clients. Our first app, **anana**, is a wedding card generator: it makes
 invitations that open on the date you choose, from RM5 for one day. **Heritage.Clo**, a clothing shop with its own
 ERP, is our first partner project, built together with the brand. **estro**, an online vinyl record shop, is on the way.
 
@@ -47,6 +47,11 @@ ERP, is our first partner project, built together with the brand. **estro**, an 
 
 We built Heritage.Clo together with the clothing brand of the same name: a website where customers shop and
 design their own shirts, and a private ERP where the team runs everything behind it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage-dark.png">
+  <img alt="Heritage.Clo's ERP dashboard, with sales for the last 30 days and the orders, payments and stock that need attention, beside a phone showing the shop's home page: Shirts, and shirts made to your design" src="assets/heritage-light.png" width="100%">
+</picture>
 
 - **A shop for phones and laptops:** search and filters, live stock for every size and colour, and checkout by bank transfer or cash on delivery.
 - **A custom shirt designer:** customers place their text and logo and choose sizes, and pay nothing until they approve the quotation.

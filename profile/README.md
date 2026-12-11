@@ -7,11 +7,12 @@
   </a>
 </p>
 
-Metro's is an ICT company founded in 2026. We design, build and run apps, our own and our partners'.
-**anana**, our wedding card generator, and **Estro**, our vinyl record shop, are live. **Heritage.Clo**, an online
-clothing shop, is our first partner project, built together with the brand. **Jual Tanah**, a land marketplace, and
-**PHYLLA**, digital wedding invitations, are working demos. We build any of them for your business, to buy or to rent
-by the month.
+Metro's is an ICT company founded in 2026. Two of our apps are live: **anana**, a wedding card generator, and
+**Estro**, a vinyl record shop. **Heritage.Clo**, an online clothing shop, was our first partner project, built together
+with the brand. **Jual Tanah**, a land marketplace, and **PHYLLA**, digital wedding invitations, are working demos. We
+build any of them for your business, to buy or to rent by the month.
+
+Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 
 ## Our products
 
@@ -67,6 +68,11 @@ design their own shirts.
 Estro is an online shop for new and used vinyl records, open now. It is based in Malaysia and sells to
 seven countries across Southeast Asia.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/estro-dark.png">
+  <img alt="Estro's home page with Sheila Majid's Legenda on red vinyl, next to a phone showing a used Tatsuro Yamashita record graded NM / VG+ at RM 329" src="assets/estro-light.png" width="100%">
+</picture>
+
 - **Used records graded twice:** each used copy gets its own photos and two grades on the Goldmine scale, one for the record and one for the sleeve.
 - **Prices in your own currency:** each of the seven countries gets prices set by hand in its own currency, never converted at checkout.
 - **Pay by bank transfer, cards next:** pay within 3 days of ordering and the records are packed once the money arrives. Cards and wallets through Stripe are coming next.
@@ -78,6 +84,11 @@ seven countries across Southeast Asia.
 
 Jual Tanah is where people in Malaysia buy and sell land. Sellers post their own ads, buyers search, ask and
 compare, and experts such as surveyors and builders find work. It is a working demo, in Malay and English.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jualtanah-dark.png">
+  <img alt="Jual Tanah's land map of Malaysia with 25 plots and the list beside it, next to a phone showing a 1.5-acre mixed orchard in Kuala Kangsar for RM 210,000" src="assets/jualtanah-light.png" width="100%">
+</picture>
 
 - **Search with the filters land buyers use:** state, district, land type, price, price per square foot and size, or only ads whose documents were checked.
 - **Every plot on one map:** all the land for sale on a map of Malaysia, with the same filters as the search.
@@ -93,6 +104,11 @@ compare, and experts such as surveyors and builders find work. It is a working d
 PHYLLA sells premium digital wedding invitations. Couples pick a design, fill in their day and send one link, and
 guests open it, RSVP and leave their wishes. It is a working demo, in Malay and English.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phylla-dark.png">
+  <img alt="PHYLLA's design catalogue with its category and style filters, next to a phone showing an invitation cover for Aisyah and Hakim addressed to the guest" src="assets/phylla-light.png" width="100%">
+</picture>
+
 - **A catalogue of designs:** every design with its price, packages for how long it stays online, and a live sample to open before paying.
 - **A cover with each guest's name:** the invitation opens on the couple's names and the name of the guest it was sent to.
 - **The day, the place and a countdown:** each event with its date, time, place and a link to the map.
@@ -105,20 +121,21 @@ guests open it, RSVP and leave their wishes. It is a working demo, in Malay and 
 
 | Our own apps | Apps for clients | Running the apps we launch |
 |---|---|---|
-| We design and build apps of our own, one problem at a time. anana came first, then Estro, a vinyl record shop; Jual Tanah, a land marketplace, and PHYLLA, wedding invitations, are next. | We also build for clients and partners: websites, web apps and digital tools. Buy one outright, or rent it by the month. Heritage.Clo, a clothing shop, was our first. | We run what we launch: hosting, fixes and updates. |
+| We build our own apps, each one for a single problem. anana and Estro, a vinyl record shop, are out; Jual Tanah, a land marketplace, and PHYLLA, wedding invitations, come next. | We build websites, web apps and digital tools for clients and partners, to buy outright or rent by the month. Heritage.Clo, a clothing shop, was the first. | After launch we host our apps, fix what breaks and keep them up to date. |
 
 ## Get one like it
 
-Like what we build? We build one like it for your business, with your brand, your words and the features you need.
-Then you choose how to have it:
+Like what we build? We build one like it for your business, in your brand and with the features you need. Then you
+buy it outright or rent it by the month:
 
-- **Buy yours:** pay once for the build, and the system is yours to run. If you like, we keep hosting and looking after it for you.
-- **Rent yours:** pay by the month and start sooner, with much less to pay up front. We build it, host it, keep it running, fix it and update it for as long as you rent.
+- **Buy yours:** you pay once for the build and the system is yours. We can keep hosting and looking after it if you want.
+- **Rent yours:** you pay by the month, so there is much less to pay up front and you can start sooner. For as long as you rent, we host the system and keep it fixed and up to date.
 
 ## Work with us
 
-A system to buy or rent, a partnership, hiring or press: tell us what you have in mind through the
-[form on our website](https://metro-s.github.io/#contact-form) and we answer by email.
+Tell us what you have in mind, whether it's a system to buy or rent, a partnership, a job or a press question.
+Write to [metrosworkwithyou@gmail.com](mailto:metrosworkwithyou@gmail.com) or use the
+[form on our website](https://metro-s.github.io/#contact-form), and we answer by email.
 
 ## In this organization
 
@@ -128,5 +145,5 @@ A system to buy or rent, a partnership, hiring or press: tell us what you have i
 <p align="center">
   <a href="https://metro-s.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png"><img alt="Metro's" src="assets/logo-light.png" height="48"></picture></a>
   <br>
-  <sub>© 2026 Metro's</sub>
+  <sub>© 2026 Metro's · METROS WORLD, 202603325896 (003916023-D)</sub>
 </p>

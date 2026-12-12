@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://metro-s.github.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Metro's: we build web apps, systems and websites. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+      <img alt="Metro's: we build web apps, systems and websites. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.jpg" width="100%">
     </picture>
   </a>
 </p>
@@ -18,8 +18,8 @@ Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 ## Our products
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Metro's products with their logos and sites: Estro, the vinyl record shop, anana, the wedding card generator, Jual Tanah, the land marketplace, and PHYLLA, the wedding invitations, are in development; Heritage.Clo, the clothing shop, is a partner project" src="assets/products-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.jpg">
+  <img alt="Metro's products with their logos and sites: Estro, the vinyl record shop, anana, the wedding card generator, Jual Tanah, the land marketplace, and PHYLLA, the wedding invitations, are in development; Heritage.Clo, the clothing shop, is a partner project" src="assets/products-light.jpg" width="100%">
 </picture>
 
 | Product | Status | What it does |
@@ -35,8 +35,8 @@ Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 ## What goes into an anana invitation
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/anana-dark.png">
-  <img alt="anana's real editor, with the eight designs and a live preview, beside a phone showing the opened card's date, time, venue and Get Directions button" src="assets/anana-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/anana-dark.jpg">
+  <img alt="anana's real editor, with the eight designs and a live preview, beside a phone showing the opened card's date, time, venue and Get Directions button" src="assets/anana-light.jpg" width="100%">
 </picture>
 
 - There are eight designs: Minimalist, Floral, Luxury, Traditional in three colours, Modern and Botanical. Each one carries the names, date, venue and up to seven photos.
@@ -54,8 +54,8 @@ We built Heritage.Clo together with the clothing brand of the same name: a websi
 design their own shirts.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage-dark.png">
-  <img alt="Heritage.Clo's custom shirt designer, with a navy shirt reading KL RUN CLUB and the sizes, print places and logo upload beside it, next to a phone showing the shop's home page: a full-screen photo behind the headline Shirts, and shirts made to your design" src="assets/heritage-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heritage-dark.jpg">
+  <img alt="Heritage.Clo's custom shirt designer, with a navy shirt reading KL RUN CLUB and the sizes, print places and logo upload beside it, next to a phone showing the shop's home page: a full-screen photo behind the headline Shirts, and shirts made to your design" src="assets/heritage-light.jpg" width="100%">
 </picture>
 
 - On the home page the logo draws itself and moves into the header, then full-screen photos change behind the headline.
@@ -70,8 +70,8 @@ Estro is an online shop for new and used vinyl records, in development. It is ba
 for buyers in seven countries across Southeast Asia.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/estro-dark.png">
-  <img alt="Estro's home page with Sheila Majid's Legenda on red vinyl, next to a phone showing a used Tatsuro Yamashita record graded NM / VG+ at RM 329" src="assets/estro-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/estro-dark.jpg">
+  <img alt="Estro's home page with Sheila Majid's Legenda on red vinyl, next to a phone showing a used Tatsuro Yamashita record graded NM / VG+ at RM 329" src="assets/estro-light.jpg" width="100%">
 </picture>
 
 - Each used copy has its own photos and two Goldmine grades, one for the record and one for the sleeve.
@@ -87,8 +87,8 @@ Jual Tanah is where people in Malaysia buy and sell land. Sellers post their own
 compare, and experts such as surveyors and builders find work. It is in development, in Malay and English.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/jualtanah-dark.png">
-  <img alt="Jual Tanah's land map of Malaysia with 25 plots and the list beside it, next to a phone showing a 1.5-acre mixed orchard in Kuala Kangsar for RM 210,000" src="assets/jualtanah-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/jualtanah-dark.jpg">
+  <img alt="Jual Tanah's land map of Malaysia with 25 plots and the list beside it, next to a phone showing a 1.5-acre mixed orchard in Kuala Kangsar for RM 210,000" src="assets/jualtanah-light.jpg" width="100%">
 </picture>
 
 - Buyers filter by state, district, land type, price, price per square foot and size, or see only ads whose documents were checked.
@@ -106,8 +106,8 @@ PHYLLA sells premium digital wedding invitations. Couples pick a design, fill in
 guests open it, RSVP and leave their wishes. It is in development, in Malay and English.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/phylla-dark.png">
-  <img alt="PHYLLA's design catalogue with its category and style filters, next to a phone showing an invitation cover for Aisyah and Hakim addressed to the guest" src="assets/phylla-light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phylla-dark.jpg">
+  <img alt="PHYLLA's design catalogue with its category and style filters, next to a phone showing an invitation cover for Aisyah and Hakim addressed to the guest" src="assets/phylla-light.jpg" width="100%">
 </picture>
 
 - Every design in the catalogue shows its price, packages for how long it stays online, and a live sample to open before paying.

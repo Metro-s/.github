@@ -2,15 +2,16 @@
   <a href="https://metro-s.github.io">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-      <img alt="Metro's: we design, build and run apps. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
+      <img alt="Metro's: we build web apps, systems and websites. The hand-drawn Metro's logo on a painted green landscape" src="assets/banner-light.png" width="100%">
     </picture>
   </a>
 </p>
 
-Metro's is an ICT company founded in 2026. Two of our apps are live: anana, a wedding card generator, and
-Estro, a vinyl record shop. Heritage.Clo, an online clothing shop, was our first partner project, built together
-with the brand. Jual Tanah, a land marketplace, and PHYLLA, digital wedding invitations, are working demos. We
-build any of them for your business, to buy or to rent by the month.
+Metro's is an ICT company founded in 2026. We build web apps, systems and websites, for ourselves and for
+other businesses. Our own apps are in development: Estro, a vinyl record shop; anana, a wedding card generator;
+Jual Tanah, a land marketplace; and PHYLLA, digital wedding invitations. Heritage.Clo, an online clothing shop,
+was the first one we built for someone else, together with the brand. We can build one like any of them for your
+business, to buy or to rent by the month.
 
 Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 
@@ -18,16 +19,16 @@ Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/products-dark.png">
-  <img alt="Metro's products with their logos and sites: Estro, the vinyl record shop, and anana, the wedding card generator, are live; Heritage.Clo, the clothing shop, is a partner project; Jual Tanah, the land marketplace, and PHYLLA, the wedding invitations, are working demos" src="assets/products-light.png" width="100%">
+  <img alt="Metro's products with their logos and sites: Estro, the vinyl record shop, anana, the wedding card generator, Jual Tanah, the land marketplace, and PHYLLA, the wedding invitations, are in development; Heritage.Clo, the clothing shop, is a partner project" src="assets/products-light.png" width="100%">
 </picture>
 
 | Product | Status | What it does |
 |---|---|---|
-| **[Estro](https://metro-s.github.io/estro)** | Live | An online shop for new and used vinyl records, based in Malaysia and shipping across Southeast Asia. |
-| **[anana](https://metro-s.github.io/anana)** | Live | A wedding card generator with eight designs, in English, Malay and Indonesian. |
-| **[Heritage.Clo](https://metro-s.github.io/heritage-clo)** | Partner project | An online clothing shop with a custom shirt designer, built together with the brand. |
-| **[Jual Tanah](https://metro-s.github.io/jual-tanah)** | Working demo | A marketplace for land in Malaysia, with document checks, a map, an experts marketplace and land tools. |
-| **[PHYLLA](https://metro-s.github.io/phylla)** | Working demo | Premium digital wedding invitations: couples pick a design and share one link, and guests RSVP and leave wishes. |
+| [Estro](https://metro-s.github.io/estro) | In development | An online shop for new and used vinyl records, based in Malaysia, for buyers across Southeast Asia. |
+| [anana](https://metro-s.github.io/anana) | In development | A wedding card generator with eight designs, in English, Malay and Indonesian. |
+| [Heritage.Clo](https://metro-s.github.io/heritage-clo) | Partner project | An online clothing shop with a custom shirt designer, built together with the brand. |
+| [Jual Tanah](https://metro-s.github.io/jual-tanah) | In development | A marketplace for land in Malaysia, with document checks, a map, an experts marketplace and land tools. |
+| [PHYLLA](https://metro-s.github.io/phylla) | In development | Premium digital wedding invitations: couples pick a design and share one link, and guests RSVP and leave wishes. |
 
 [See all our products](https://metro-s.github.io/products)
 
@@ -65,8 +66,8 @@ design their own shirts.
 
 ## Estro, our vinyl record shop
 
-Estro is an online shop for new and used vinyl records, open now. It is based in Malaysia and sells to
-seven countries across Southeast Asia.
+Estro is an online shop for new and used vinyl records, in development. It is based in Malaysia and is made
+for buyers in seven countries across Southeast Asia.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/estro-dark.png">
@@ -83,7 +84,7 @@ seven countries across Southeast Asia.
 ## Jual Tanah, our land marketplace
 
 Jual Tanah is where people in Malaysia buy and sell land. Sellers post their own ads, buyers search, ask and
-compare, and experts such as surveyors and builders find work. It is a working demo, in Malay and English.
+compare, and experts such as surveyors and builders find work. It is in development, in Malay and English.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/jualtanah-dark.png">
@@ -102,7 +103,7 @@ compare, and experts such as surveyors and builders find work. It is a working d
 ## PHYLLA, our wedding invitations
 
 PHYLLA sells premium digital wedding invitations. Couples pick a design, fill in their day and send one link, and
-guests open it, RSVP and leave their wishes. It is a working demo, in Malay and English.
+guests open it, RSVP and leave their wishes. It is in development, in Malay and English.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/phylla-dark.png">
@@ -119,13 +120,13 @@ guests open it, RSVP and leave their wishes. It is a working demo, in Malay and 
 
 ## What Metro's does
 
-| Our own apps | Apps for clients | Running the apps we launch |
+| Our own apps | Work for other businesses | Running the apps we launch |
 |---|---|---|
-| We build our own apps, each one for a single problem. anana and Estro, a vinyl record shop, are out; Jual Tanah, a land marketplace, and PHYLLA, wedding invitations, come next. | We build websites, web apps and digital tools for clients and partners, to buy outright or rent by the month. Heritage.Clo, a clothing shop, was the first. | After launch we host our apps, fix what breaks and keep them up to date. |
+| We build our own apps, each one for a single problem. Estro, anana, Jual Tanah and PHYLLA are all in development. | We build websites, web apps and systems for clients and partners, to buy outright or rent by the month. Heritage.Clo, a clothing shop, was the first. | After launch we host our apps, fix what breaks and keep them up to date. |
 
 ## Get one like it
 
-We can build an app like these for your business, in your brand and with the features you need. You then
+We can build a web app, system or website like these for your business, in your brand and with the features you need. You then
 buy it outright or rent it by the month.
 
 - To buy, you pay once for the build and the system is yours. We can keep hosting and looking after it if you want.

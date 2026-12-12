@@ -45,7 +45,7 @@ Our website is in English and [Bahasa Melayu](https://metro-s.github.io/ms).
 - It stays online for 1 to 90 days, opening at 00:00 on the date you pick and closing by itself. One day costs RM5 and 30 days cost RM15.
 - You share the link on WhatsApp, or print its QR code on paper cards for older relatives.
 
-[Try anana](https://anana.wedding-card-generator.workers.dev/) · [Read more about anana](https://metro-s.github.io/anana)
+[Read more about anana](https://metro-s.github.io/anana)
 
 ## Heritage.Clo, our first partner project
 
@@ -78,7 +78,7 @@ seven countries across Southeast Asia.
 - Customers pay by bank transfer within 3 days of ordering, and the records are packed once the money arrives. Cards and wallets through Stripe come next.
 - Estro Points: one point for every RM 1 spent, and 100 points take RM 5 off the next order. Points last 12 months.
 
-[Visit Estro](https://estro.tailbfda78.ts.net/) · [Read more about Estro](https://metro-s.github.io/estro)
+[Read more about Estro](https://metro-s.github.io/estro)
 
 ## Jual Tanah, our land marketplace
 
